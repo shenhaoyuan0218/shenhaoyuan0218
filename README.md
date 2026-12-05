@@ -4,7 +4,7 @@
 
 **[访问我的个人网站](https://shenhaoyuan0218.github.io/about-me/)** · [about-me 源码](https://github.com/shenhaoyuan0218/about-me)
 
-我在宁波诺丁汉大学学习计算机科学，关注 AI 基础设施和高性能计算。个人网站上有我的简介和简历，下面是我的项目和学习记录。
+我在宁波诺丁汉大学学习计算机科学，关注 AI 基础设施。个人网站上有我的简介和简历，下面是我的项目和学习记录。
 
 ## GPU 编程与学习笔记
 
